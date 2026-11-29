@@ -1,10 +1,11 @@
 # Chicago Traffic Camera Database Analysis
 
 ## Table Of Contents
--[About](#About-The-Project). 
--[Built With](#Built-With). 
--[Installation](#Installation). 
--[How To Run](How-To-Run). 
+
+-[About](#About-The-Project)
+-[Built With](#Built-With)
+-[Installation](#Installation) 
+-[How To Run](How-To-Run)
 -[Commands](Commands)
 
 ## About The Project
