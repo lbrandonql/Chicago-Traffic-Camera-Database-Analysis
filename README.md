@@ -11,4 +11,3 @@ This program was built to analyze Chicago red light & speed camera violations lo
 3. Run pip install -r requirements.txt in your terminal
 4. To run the program, type python3 main.py into your terminal!
 
-
