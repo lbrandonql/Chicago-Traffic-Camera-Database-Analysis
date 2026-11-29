@@ -4,3 +4,8 @@ This program was built to analyze Chicago red light & speed camera violations lo
 # Built With
 - Python
 - SQLIte3 Database
+
+# Getting Started
+1. Download the zipped Database files on the right under the "Releases" section
+2. Unzip that file and drag the two database files into your project folder
+3. 
