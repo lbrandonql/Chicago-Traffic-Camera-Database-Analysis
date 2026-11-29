@@ -8,4 +8,7 @@ This program was built to analyze Chicago red light & speed camera violations lo
 # Getting Started
 1. Download the zipped Database files on the right under the "Releases" section
 2. Unzip that file and drag the two database files into your project folder
-3. 
+3. Run pip install -r requirements.txt in your terminal
+4. To run the program, type python3 main.py into your terminal!
+
+
