@@ -6,8 +6,9 @@
 [Built With](#built-with)  
 [Installation](#installation)  
 [How To Run](#how-to-run)  
-[Commands](#commands)/
+[Commands](#commands) \
 [Conclusion](#conclusion)
+
 
 ## About The Project
 This program was built to analyze Chicago red light & speed camera violations located on various intersections around the Chicagoland area. It supports various commands, and some have visual graphical representation of the data by utilizing matplotlib.
