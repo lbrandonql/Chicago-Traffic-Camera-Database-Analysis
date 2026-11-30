@@ -7,6 +7,7 @@
 [Installation](#installation)  
 [How To Run](#how-to-run)  
 [Commands](#commands)
+[Conclusion](#conclusion)
 
 ## About The Project
 This program was built to analyze Chicago red light & speed camera violations located on various intersections around the Chicagoland area. It supports various commands, and some have visual graphical representation of the data by utilizing matplotlib.
@@ -28,5 +29,8 @@ python3 main.py
 
 ## Commands
 <img width="534" height="193" alt="image" src="https://github.com/user-attachments/assets/7182b5b2-445e-4468-bdfa-9338a2755482" />
+
+## Conclusion
+Overall, this project was incredibly fun to build as an introduction to integrating SQL into Python. It taught me a lot about how databases work, and what to expect when querying data. I plan to take this project and elevate it with a graphical user interface showing the actual intersections by utilizing the Google Maps API sometime in the future!
 
 
